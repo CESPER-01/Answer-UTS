@@ -1,0 +1,35 @@
+body {
+    background-color: #f0f8ff;
+}
+
+/* Selector id */
+#main-title {
+    color: darkblue;
+}
+
+/* Selector class */
+.content {
+    
+    background-color: #ffbaba;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Selector tag h2 */
+h2 {
+    color: green;
+}
+
+/* Selector tag p */
+p {
+    color: #333;
+}
+
+/* Selector kombinasi */
+.content p {
+    font-style: italic;
+}
+h1{
+    background-color: #8bc9ff;
+
+}

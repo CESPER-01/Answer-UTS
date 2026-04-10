@@ -18,6 +18,14 @@
  * PUT YOUR CODE BELOW HERE
 */
 
+const alas   = 10;
+const tinggi = 10;
+
+let luas = (alas * tinggi) / 2;
+
+console.log("Luas segitiga adalah: " + luas);
+
+
 
 
 
